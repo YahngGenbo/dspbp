@@ -1,0 +1,6301 @@
+{
+ "items": [
+  {
+   "id": 1001,
+   "name": "铁矿",
+   "type": 1,
+   "icon": "iron-ore"
+  },
+  {
+   "id": 1002,
+   "name": "铜矿",
+   "type": 1,
+   "icon": "copper-ore"
+  },
+  {
+   "id": 1003,
+   "name": "硅石",
+   "type": 1,
+   "icon": "silicium-ore"
+  },
+  {
+   "id": 1004,
+   "name": "钛石",
+   "type": 1,
+   "icon": "titanium-ore"
+  },
+  {
+   "id": 1005,
+   "name": "石矿",
+   "type": 1,
+   "icon": "stone-ore"
+  },
+  {
+   "id": 1006,
+   "name": "煤矿",
+   "type": 1,
+   "icon": "coal-ore"
+  },
+  {
+   "id": 1030,
+   "name": "木材",
+   "type": 1,
+   "icon": "wood"
+  },
+  {
+   "id": 1031,
+   "name": "植物燃料",
+   "type": 1,
+   "icon": "plant-fuel"
+  },
+  {
+   "id": 1011,
+   "name": "可燃冰",
+   "type": 1,
+   "icon": "gas-hydrate"
+  },
+  {
+   "id": 1012,
+   "name": "金伯利矿石",
+   "type": 1,
+   "icon": "diamond-ore"
+  },
+  {
+   "id": 1013,
+   "name": "分形硅石",
+   "type": 1,
+   "icon": "fractal-silica"
+  },
+  {
+   "id": 1014,
+   "name": "光栅石",
+   "type": 1,
+   "icon": "grating-ore"
+  },
+  {
+   "id": 1015,
+   "name": "刺笋结晶",
+   "type": 1,
+   "icon": "bamboo-crystal"
+  },
+  {
+   "id": 1016,
+   "name": "单极磁石",
+   "type": 1,
+   "icon": "mono-mag-ore"
+  },
+  {
+   "id": 1101,
+   "name": "铁块",
+   "type": 2,
+   "icon": "iron-plate"
+  },
+  {
+   "id": 1104,
+   "name": "铜块",
+   "type": 2,
+   "icon": "copper-plate"
+  },
+  {
+   "id": 1105,
+   "name": "高纯硅块",
+   "type": 2,
+   "icon": "silicium-single-crystal"
+  },
+  {
+   "id": 1106,
+   "name": "钛块",
+   "type": 2,
+   "icon": "titanium-plate"
+  },
+  {
+   "id": 1108,
+   "name": "石材",
+   "type": 2,
+   "icon": "stone-brick"
+  },
+  {
+   "id": 1109,
+   "name": "高能石墨",
+   "type": 2,
+   "icon": "graphite"
+  },
+  {
+   "id": 1103,
+   "name": "钢材",
+   "type": 2,
+   "icon": "steel-plate"
+  },
+  {
+   "id": 1107,
+   "name": "钛合金",
+   "type": 2,
+   "icon": "titanium-alloy"
+  },
+  {
+   "id": 1110,
+   "name": "玻璃",
+   "type": 2,
+   "icon": "glass"
+  },
+  {
+   "id": 1119,
+   "name": "钛化玻璃",
+   "type": 2,
+   "icon": "titan-glass"
+  },
+  {
+   "id": 1111,
+   "name": "棱镜",
+   "type": 2,
+   "icon": "prism"
+  },
+  {
+   "id": 1112,
+   "name": "金刚石",
+   "type": 2,
+   "icon": "diamond"
+  },
+  {
+   "id": 1113,
+   "name": "晶格硅",
+   "type": 2,
+   "icon": "silicium-high-purity"
+  },
+  {
+   "id": 1201,
+   "name": "齿轮",
+   "type": 3,
+   "icon": "gear-wheel"
+  },
+  {
+   "id": 1102,
+   "name": "磁铁",
+   "type": 2,
+   "icon": "magnet"
+  },
+  {
+   "id": 1202,
+   "name": "磁线圈",
+   "type": 3,
+   "icon": "magnetism-wire"
+  },
+  {
+   "id": 1203,
+   "name": "电动机",
+   "type": 3,
+   "icon": "electric-motor"
+  },
+  {
+   "id": 1204,
+   "name": "电磁涡轮",
+   "type": 3,
+   "icon": "mag-turbine"
+  },
+  {
+   "id": 1205,
+   "name": "超级磁场环",
+   "type": 3,
+   "icon": "hyper-magnetism-ring"
+  },
+  {
+   "id": 1206,
+   "name": "粒子容器",
+   "type": 3,
+   "icon": "partical-capacitor"
+  },
+  {
+   "id": 1127,
+   "name": "奇异物质",
+   "type": 2,
+   "icon": "strange-matter-generator"
+  },
+  {
+   "id": 1301,
+   "name": "电路板",
+   "type": 3,
+   "icon": "circuit-board"
+  },
+  {
+   "id": 1303,
+   "name": "处理器",
+   "type": 3,
+   "icon": "processor"
+  },
+  {
+   "id": 1305,
+   "name": "量子芯片",
+   "type": 3,
+   "icon": "quantum-processor"
+  },
+  {
+   "id": 1302,
+   "name": "微晶元件",
+   "type": 3,
+   "icon": "micro-component"
+  },
+  {
+   "id": 1304,
+   "name": "位面过滤器",
+   "type": 3,
+   "icon": "plane-filter"
+  },
+  {
+   "id": 1402,
+   "name": "粒子宽带",
+   "type": 3,
+   "icon": "particle-wide-band"
+  },
+  {
+   "id": 1401,
+   "name": "电浆激发器",
+   "type": 3,
+   "icon": "plasma-generator"
+  },
+  {
+   "id": 1404,
+   "name": "光子合并器",
+   "type": 3,
+   "icon": "photo-shifter"
+  },
+  {
+   "id": 1501,
+   "name": "太阳帆",
+   "type": 4,
+   "icon": "solar-collector"
+  },
+  {
+   "id": 1000,
+   "name": "水",
+   "type": 1,
+   "icon": "water"
+  },
+  {
+   "id": 1007,
+   "name": "原油",
+   "type": 1,
+   "icon": "oil"
+  },
+  {
+   "id": 1114,
+   "name": "精炼油",
+   "type": 2,
+   "icon": "refined-oil"
+  },
+  {
+   "id": 1116,
+   "name": "硫酸",
+   "type": 2,
+   "icon": "sulphuric-acid"
+  },
+  {
+   "id": 1120,
+   "name": "氢",
+   "type": 2,
+   "icon": "hydrogen"
+  },
+  {
+   "id": 1121,
+   "name": "重氢",
+   "type": 2,
+   "icon": "deuterium"
+  },
+  {
+   "id": 1122,
+   "name": "反物质",
+   "type": 2,
+   "icon": "anti-matter"
+  },
+  {
+   "id": 1208,
+   "name": "临界光子",
+   "type": 2,
+   "icon": "photon-capacitor-full"
+  },
+  {
+   "id": 1801,
+   "name": "液氢燃料棒",
+   "type": 4,
+   "icon": "hydrogen-energy-fuel"
+  },
+  {
+   "id": 1802,
+   "name": "氘核燃料棒",
+   "type": 4,
+   "icon": "deuterium-energy-fuel"
+  },
+  {
+   "id": 1803,
+   "name": "反物质燃料棒",
+   "type": 4,
+   "icon": "antimatter-energy-fuel"
+  },
+  {
+   "id": 1804,
+   "name": "奇异湮灭燃料棒",
+   "type": 4,
+   "icon": "virtual-energy-fuel"
+  },
+  {
+   "id": 1115,
+   "name": "塑料",
+   "type": 2,
+   "icon": "plastic"
+  },
+  {
+   "id": 1123,
+   "name": "石墨烯",
+   "type": 2,
+   "icon": "graphene"
+  },
+  {
+   "id": 1124,
+   "name": "碳纳米管",
+   "type": 2,
+   "icon": "nanotube"
+  },
+  {
+   "id": 1117,
+   "name": "有机晶体",
+   "type": 2,
+   "icon": "crystal-rubber"
+  },
+  {
+   "id": 1118,
+   "name": "钛晶石",
+   "type": 2,
+   "icon": "titan-crystal"
+  },
+  {
+   "id": 1126,
+   "name": "卡西米尔晶体",
+   "type": 2,
+   "icon": "casimir-crystal"
+  },
+  {
+   "id": 1128,
+   "name": "燃烧单元",
+   "type": 3,
+   "icon": "explosive"
+  },
+  {
+   "id": 1129,
+   "name": "爆破单元",
+   "type": 3,
+   "icon": "high-explosive"
+  },
+  {
+   "id": 1130,
+   "name": "晶石爆破单元",
+   "type": 3,
+   "icon": "particle-explosive"
+  },
+  {
+   "id": 1209,
+   "name": "引力透镜",
+   "type": 3,
+   "icon": "gravity-lens"
+  },
+  {
+   "id": 1210,
+   "name": "空间翘曲器",
+   "type": 3,
+   "icon": "space-warper"
+  },
+  {
+   "id": 1403,
+   "name": "湮灭约束球",
+   "type": 3,
+   "icon": "fusion-capacitor"
+  },
+  {
+   "id": 1407,
+   "name": "动力引擎",
+   "type": 3,
+   "icon": "engine"
+  },
+  {
+   "id": 1405,
+   "name": "推进器",
+   "type": 3,
+   "icon": "fuel-thruster"
+  },
+  {
+   "id": 1406,
+   "name": "加力推进器",
+   "type": 3,
+   "icon": "ion-thruster"
+  },
+  {
+   "id": 5003,
+   "name": "配送运输机",
+   "type": 5,
+   "icon": "delivery-drone"
+  },
+  {
+   "id": 5001,
+   "name": "物流运输机",
+   "type": 5,
+   "icon": "logistic-drone"
+  },
+  {
+   "id": 5002,
+   "name": "星际物流运输船",
+   "type": 5,
+   "icon": "logistic-vessel"
+  },
+  {
+   "id": 1125,
+   "name": "框架材料",
+   "type": 2,
+   "icon": "frame-material"
+  },
+  {
+   "id": 1502,
+   "name": "戴森球组件",
+   "type": 3,
+   "icon": "dyson-sphere-component"
+  },
+  {
+   "id": 1503,
+   "name": "小型运载火箭",
+   "type": 4,
+   "icon": "rocket"
+  },
+  {
+   "id": 1131,
+   "name": "地基",
+   "type": 3,
+   "icon": "terrain-tool"
+  },
+  {
+   "id": 1141,
+   "name": "增产剂 Mk.I",
+   "type": 2,
+   "icon": "accelerator-1"
+  },
+  {
+   "id": 1142,
+   "name": "增产剂 Mk.II",
+   "type": 2,
+   "icon": "accelerator-2"
+  },
+  {
+   "id": 1143,
+   "name": "增产剂 Mk.III",
+   "type": 2,
+   "icon": "accelerator-3"
+  },
+  {
+   "id": 1601,
+   "name": "机枪弹箱",
+   "type": 4,
+   "icon": "bullet"
+  },
+  {
+   "id": 1602,
+   "name": "钛化弹箱",
+   "type": 4,
+   "icon": "bullet-titanium"
+  },
+  {
+   "id": 1603,
+   "name": "超合金弹箱",
+   "type": 4,
+   "icon": "bullet-alloy"
+  },
+  {
+   "id": 1604,
+   "name": "炮弹组",
+   "type": 4,
+   "icon": "cannonball"
+  },
+  {
+   "id": 1605,
+   "name": "高爆炮弹组",
+   "type": 4,
+   "icon": "cannonball-cluster"
+  },
+  {
+   "id": 1606,
+   "name": "晶石炮弹组",
+   "type": 4,
+   "icon": "cannonball-alloy"
+  },
+  {
+   "id": 1607,
+   "name": "等离子胶囊",
+   "type": 4,
+   "icon": "capsule-energy"
+  },
+  {
+   "id": 1608,
+   "name": "反物质胶囊",
+   "type": 4,
+   "icon": "capsule-antimatter"
+  },
+  {
+   "id": 1609,
+   "name": "导弹组",
+   "type": 4,
+   "icon": "missile"
+  },
+  {
+   "id": 1610,
+   "name": "超音速导弹组",
+   "type": 4,
+   "icon": "missile-supersonic"
+  },
+  {
+   "id": 1611,
+   "name": "引力导弹组",
+   "type": 4,
+   "icon": "missile-graviton"
+  },
+  {
+   "id": 1612,
+   "name": "干扰胶囊",
+   "type": 4,
+   "icon": "em-disturb"
+  },
+  {
+   "id": 1613,
+   "name": "压制胶囊",
+   "type": 4,
+   "icon": "em-suppress"
+  },
+  {
+   "id": 5101,
+   "name": "原型机",
+   "type": 4,
+   "icon": "fighter-shield"
+  },
+  {
+   "id": 5102,
+   "name": "精准无人机",
+   "type": 4,
+   "icon": "fighter-plasma"
+  },
+  {
+   "id": 5103,
+   "name": "攻击无人机",
+   "type": 4,
+   "icon": "fighter-laser"
+  },
+  {
+   "id": 5111,
+   "name": "护卫舰",
+   "type": 4,
+   "icon": "warship-plasma"
+  },
+  {
+   "id": 5112,
+   "name": "驱逐舰",
+   "type": 4,
+   "icon": "warship-laser"
+  },
+  {
+   "id": 5201,
+   "name": "黑雾矩阵",
+   "type": 10,
+   "icon": "memory"
+  },
+  {
+   "id": 5202,
+   "name": "硅基神经元",
+   "type": 10,
+   "icon": "silicon-neuron"
+  },
+  {
+   "id": 5203,
+   "name": "物质重组器",
+   "type": 10,
+   "icon": "reassembler"
+  },
+  {
+   "id": 5204,
+   "name": "负熵奇点",
+   "type": 10,
+   "icon": "negentropy"
+  },
+  {
+   "id": 5205,
+   "name": "核心素",
+   "type": 10,
+   "icon": "virtual-particle"
+  },
+  {
+   "id": 5206,
+   "name": "能量碎片",
+   "type": 10,
+   "icon": "energy-fragment"
+  },
+  {
+   "id": 2001,
+   "name": "传送带",
+   "type": 5,
+   "icon": "belt-1"
+  },
+  {
+   "id": 2002,
+   "name": "高速传送带",
+   "type": 5,
+   "icon": "belt-2"
+  },
+  {
+   "id": 2003,
+   "name": "极速传送带",
+   "type": 5,
+   "icon": "belt-3"
+  },
+  {
+   "id": 2011,
+   "name": "分拣器",
+   "type": 5,
+   "icon": "inserter-1"
+  },
+  {
+   "id": 2012,
+   "name": "高速分拣器",
+   "type": 5,
+   "icon": "inserter-2"
+  },
+  {
+   "id": 2013,
+   "name": "极速分拣器",
+   "type": 5,
+   "icon": "inserter-3"
+  },
+  {
+   "id": 2014,
+   "name": "集装分拣器",
+   "type": 5,
+   "icon": "inserter-4"
+  },
+  {
+   "id": 2020,
+   "name": "四向分流器",
+   "type": 5,
+   "icon": "splitter-4dir"
+  },
+  {
+   "id": 2040,
+   "name": "自动集装机",
+   "type": 5,
+   "icon": "piler"
+  },
+  {
+   "id": 2030,
+   "name": "流速监测器",
+   "type": 5,
+   "icon": "monitor"
+  },
+  {
+   "id": 2313,
+   "name": "喷涂机",
+   "type": 6,
+   "icon": "spray-coater"
+  },
+  {
+   "id": 2107,
+   "name": "物流配送器",
+   "type": 5,
+   "icon": "delivery-machine"
+  },
+  {
+   "id": 2101,
+   "name": "小型储物仓",
+   "type": 5,
+   "icon": "storage-1"
+  },
+  {
+   "id": 2102,
+   "name": "大型储物仓",
+   "type": 5,
+   "icon": "storage-2"
+  },
+  {
+   "id": 2106,
+   "name": "储液罐",
+   "type": 5,
+   "icon": "storage-tank"
+  },
+  {
+   "id": 2303,
+   "name": "制造台 Mk.I",
+   "type": 6,
+   "icon": "assembler-1",
+   "speed": 0.75,
+   "space": 10.24,
+   "powerKw": 270
+  },
+  {
+   "id": 2304,
+   "name": "制造台 Mk.II",
+   "type": 6,
+   "icon": "assembler-2",
+   "speed": 1,
+   "space": 10.24,
+   "powerKw": 540
+  },
+  {
+   "id": 2305,
+   "name": "制造台 Mk.III",
+   "type": 6,
+   "icon": "assembler-3",
+   "speed": 1.5,
+   "space": 10.24,
+   "powerKw": 1080
+  },
+  {
+   "id": 2318,
+   "name": "重组式制造台",
+   "type": 6,
+   "icon": "assembler-4",
+   "speed": 3,
+   "space": 10.24,
+   "powerKw": 2700
+  },
+  {
+   "id": 2201,
+   "name": "电力感应塔",
+   "type": 5,
+   "icon": "tesla-coil"
+  },
+  {
+   "id": 2202,
+   "name": "无线输电塔",
+   "type": 5,
+   "icon": "charging-pole"
+  },
+  {
+   "id": 2212,
+   "name": "卫星配电站",
+   "type": 5,
+   "icon": "orbital-substation"
+  },
+  {
+   "id": 2203,
+   "name": "风力涡轮机",
+   "type": 6,
+   "icon": "wind-turbine"
+  },
+  {
+   "id": 2204,
+   "name": "火力发电厂",
+   "type": 6,
+   "icon": "fuel-plant"
+  },
+  {
+   "id": 2211,
+   "name": "微型聚变发电站",
+   "type": 6,
+   "icon": "fusion-power-station"
+  },
+  {
+   "id": 2213,
+   "name": "地热发电站",
+   "type": 6,
+   "icon": "geothermal-power-station"
+  },
+  {
+   "id": 2301,
+   "name": "采矿机",
+   "type": 6,
+   "icon": "mining-drill",
+   "speed": 0.5,
+   "space": 15,
+   "powerKw": 420
+  },
+  {
+   "id": 2316,
+   "name": "大型采矿机",
+   "type": 6,
+   "icon": "mining-drill-mk2",
+   "speed": 1,
+   "space": 25,
+   "powerKw": 2940
+  },
+  {
+   "id": 2306,
+   "name": "抽水站",
+   "type": 6,
+   "icon": "water-pump",
+   "speed": 0.8333333333333334,
+   "space": 12,
+   "powerKw": 300
+  },
+  {
+   "id": 2302,
+   "name": "电弧熔炉",
+   "type": 6,
+   "icon": "smelter",
+   "speed": 1,
+   "space": 5.76,
+   "powerKw": 360
+  },
+  {
+   "id": 2315,
+   "name": "位面熔炉",
+   "type": 6,
+   "icon": "smelter-2",
+   "speed": 2,
+   "space": 5.76,
+   "powerKw": 1440
+  },
+  {
+   "id": 2319,
+   "name": "负熵熔炉",
+   "type": 6,
+   "icon": "smelter-3",
+   "speed": 3,
+   "space": 5.76,
+   "powerKw": 2880
+  },
+  {
+   "id": 2307,
+   "name": "原油萃取站",
+   "type": 6,
+   "icon": "oil-extractor",
+   "speed": 1,
+   "space": 50,
+   "powerKw": 840
+  },
+  {
+   "id": 2308,
+   "name": "原油精炼厂",
+   "type": 6,
+   "icon": "oil-refinery",
+   "speed": 1,
+   "space": 18,
+   "powerKw": 960
+  },
+  {
+   "id": 2309,
+   "name": "化工厂",
+   "type": 6,
+   "icon": "chemical-plant",
+   "speed": 1,
+   "space": 23.76,
+   "powerKw": 720
+  },
+  {
+   "id": 2317,
+   "name": "量子化工厂",
+   "type": 6,
+   "icon": "chemical-plant-2",
+   "speed": 2,
+   "space": 23.76,
+   "powerKw": 2160
+  },
+  {
+   "id": 2314,
+   "name": "分馏塔",
+   "type": 6,
+   "icon": "fractionator",
+   "speed": 1,
+   "space": 12.96,
+   "powerKw": 720
+  },
+  {
+   "id": 2205,
+   "name": "太阳能板",
+   "type": 6,
+   "icon": "solar-panel"
+  },
+  {
+   "id": 2206,
+   "name": "蓄电器",
+   "type": 5,
+   "icon": "accumulator",
+   "speed": 1,
+   "space": 4,
+   "powerKw": 0
+  },
+  {
+   "id": 2207,
+   "name": "蓄电器（满）",
+   "type": 5,
+   "icon": "accumulator-full",
+   "speed": 1,
+   "space": 4,
+   "powerKw": 0
+  },
+  {
+   "id": 2311,
+   "name": "电磁轨道弹射器",
+   "type": 6,
+   "icon": "em-rail-ejector"
+  },
+  {
+   "id": 2208,
+   "name": "射线重构站",
+   "type": 6,
+   "icon": "ray-receiver",
+   "speed": 1,
+   "space": 54.82,
+   "powerKw": 0
+  },
+  {
+   "id": 2312,
+   "name": "垂直发射井",
+   "type": 6,
+   "icon": "vertical-launching-silo"
+  },
+  {
+   "id": 2209,
+   "name": "能量枢纽",
+   "type": 5,
+   "icon": "energy-exchanger",
+   "speed": 1,
+   "space": 64,
+   "powerKw": 0
+  },
+  {
+   "id": 2310,
+   "name": "微型粒子对撞机",
+   "type": 6,
+   "icon": "hadron-collider",
+   "speed": 1,
+   "space": 45.12,
+   "powerKw": 12000
+  },
+  {
+   "id": 2210,
+   "name": "人造恒星",
+   "type": 6,
+   "icon": "fusion-reactor"
+  },
+  {
+   "id": 2103,
+   "name": "行星内物流运输站",
+   "type": 5,
+   "icon": "logistic-station"
+  },
+  {
+   "id": 2104,
+   "name": "星际物流运输站",
+   "type": 5,
+   "icon": "interstellar-logistic-station"
+  },
+  {
+   "id": 2105,
+   "name": "轨道采集器",
+   "type": 5,
+   "icon": "orbital-collector",
+   "speed": 8,
+   "space": 0,
+   "powerKw": 30000
+  },
+  {
+   "id": 2901,
+   "name": "矩阵研究站",
+   "type": 6,
+   "icon": "lab",
+   "speed": 1,
+   "space": 20.25,
+   "powerKw": 480
+  },
+  {
+   "id": 2902,
+   "name": "自演化研究站",
+   "type": 6,
+   "icon": "lab-2",
+   "speed": 3,
+   "space": 20.25,
+   "powerKw": 1920
+  },
+  {
+   "id": 3001,
+   "name": "高斯机枪塔",
+   "type": 8,
+   "icon": "turret-gauss"
+  },
+  {
+   "id": 3002,
+   "name": "高频激光塔",
+   "type": 8,
+   "icon": "turret-laser"
+  },
+  {
+   "id": 3003,
+   "name": "聚爆加农炮",
+   "type": 8,
+   "icon": "turret-cannon"
+  },
+  {
+   "id": 3004,
+   "name": "磁化电浆炮",
+   "type": 8,
+   "icon": "turret-plasma"
+  },
+  {
+   "id": 3005,
+   "name": "导弹防御塔",
+   "type": 8,
+   "icon": "turret-missile"
+  },
+  {
+   "id": 3006,
+   "name": "干扰塔",
+   "type": 8,
+   "icon": "turret-disturb"
+  },
+  {
+   "id": 3007,
+   "name": "信号塔",
+   "type": 9,
+   "icon": "turret-signal"
+  },
+  {
+   "id": 3008,
+   "name": "行星护盾发生器",
+   "type": 9,
+   "icon": "turret-shield"
+  },
+  {
+   "id": 3009,
+   "name": "战场分析基站",
+   "type": 9,
+   "icon": "battle-base"
+  },
+  {
+   "id": 3010,
+   "name": "近程电浆塔",
+   "type": 8,
+   "icon": "turret-plasma-ground"
+  },
+  {
+   "id": 6001,
+   "name": "电磁矩阵",
+   "type": 11,
+   "icon": "t-matrix"
+  },
+  {
+   "id": 6002,
+   "name": "能量矩阵",
+   "type": 11,
+   "icon": "e-matrix"
+  },
+  {
+   "id": 6003,
+   "name": "结构矩阵",
+   "type": 11,
+   "icon": "c-matrix"
+  },
+  {
+   "id": 6004,
+   "name": "信息矩阵",
+   "type": 11,
+   "icon": "i-matrix"
+  },
+  {
+   "id": 6005,
+   "name": "引力矩阵",
+   "type": 11,
+   "icon": "g-matrix"
+  },
+  {
+   "id": 6006,
+   "name": "宇宙矩阵",
+   "type": 11,
+   "icon": "u-matrix"
+  }
+ ],
+ "recipes": [
+  {
+   "id": 1,
+   "type": 1,
+   "name": "铁块",
+   "time": 1,
+   "icon": "iron-plate",
+   "inputs": [
+    {
+     "item": 1001,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1101,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2302,
+    2315,
+    2319
+   ],
+   "mob": 3
+  },
+  {
+   "id": 2,
+   "type": 1,
+   "name": "磁铁",
+   "time": 1.5,
+   "icon": "magnet",
+   "inputs": [
+    {
+     "item": 1001,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1102,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2302,
+    2315,
+    2319
+   ],
+   "mob": 3
+  },
+  {
+   "id": 3,
+   "type": 1,
+   "name": "铜块",
+   "time": 1,
+   "icon": "copper-plate",
+   "inputs": [
+    {
+     "item": 1002,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1104,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2302,
+    2315,
+    2319
+   ],
+   "mob": 3
+  },
+  {
+   "id": 4,
+   "type": 1,
+   "name": "石材",
+   "time": 1,
+   "icon": "stone-brick",
+   "inputs": [
+    {
+     "item": 1005,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1108,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2302,
+    2315,
+    2319
+   ],
+   "mob": 3
+  },
+  {
+   "id": 5,
+   "type": 4,
+   "name": "齿轮",
+   "time": 1,
+   "icon": "gear-wheel",
+   "inputs": [
+    {
+     "item": 1101,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1201,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 6,
+   "type": 4,
+   "name": "磁线圈",
+   "time": 1,
+   "icon": "magnetism-wire",
+   "inputs": [
+    {
+     "item": 1102,
+     "count": 2
+    },
+    {
+     "item": 1104,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1202,
+     "count": 2
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 7,
+   "type": 4,
+   "name": "风力涡轮机",
+   "time": 4,
+   "icon": "wind-turbine",
+   "inputs": [
+    {
+     "item": 1101,
+     "count": 6
+    },
+    {
+     "item": 1201,
+     "count": 1
+    },
+    {
+     "item": 1202,
+     "count": 3
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2203,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 8,
+   "type": 4,
+   "name": "电力感应塔",
+   "time": 1,
+   "icon": "tesla-coil",
+   "inputs": [
+    {
+     "item": 1101,
+     "count": 2
+    },
+    {
+     "item": 1202,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2201,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 9,
+   "type": 15,
+   "name": "电磁矩阵",
+   "time": 3,
+   "icon": "t-matrix",
+   "inputs": [
+    {
+     "item": 1202,
+     "count": 1
+    },
+    {
+     "item": 1301,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 6001,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2901,
+    2902
+   ],
+   "mob": 3
+  },
+  {
+   "id": 10,
+   "type": 4,
+   "name": "矩阵研究站",
+   "time": 3,
+   "icon": "lab",
+   "inputs": [
+    {
+     "item": 1101,
+     "count": 8
+    },
+    {
+     "item": 1110,
+     "count": 4
+    },
+    {
+     "item": 1301,
+     "count": 4
+    },
+    {
+     "item": 1202,
+     "count": 4
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2901,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 11,
+   "type": 4,
+   "name": "棱镜",
+   "time": 2,
+   "icon": "prism",
+   "inputs": [
+    {
+     "item": 1110,
+     "count": 3
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1111,
+     "count": 2
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 12,
+   "type": 4,
+   "name": "电浆激发器",
+   "time": 2,
+   "icon": "plasma-generator",
+   "inputs": [
+    {
+     "item": 1202,
+     "count": 4
+    },
+    {
+     "item": 1111,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1401,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 13,
+   "type": 4,
+   "name": "无线输电塔",
+   "time": 3,
+   "icon": "charging-pole",
+   "inputs": [
+    {
+     "item": 2201,
+     "count": 1
+    },
+    {
+     "item": 1401,
+     "count": 3
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2202,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 1
+  },
+  {
+   "id": 14,
+   "type": 4,
+   "name": "原油萃取站",
+   "time": 8,
+   "icon": "oil-extractor",
+   "inputs": [
+    {
+     "item": 1103,
+     "count": 12
+    },
+    {
+     "item": 1108,
+     "count": 12
+    },
+    {
+     "item": 1301,
+     "count": 6
+    },
+    {
+     "item": 1401,
+     "count": 4
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2307,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 15,
+   "type": 4,
+   "name": "原油精炼厂",
+   "time": 6,
+   "icon": "oil-refinery",
+   "inputs": [
+    {
+     "item": 1103,
+     "count": 10
+    },
+    {
+     "item": 1108,
+     "count": 10
+    },
+    {
+     "item": 1301,
+     "count": 6
+    },
+    {
+     "item": 1401,
+     "count": 6
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2308,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 16,
+   "type": 3,
+   "name": "等离子精炼",
+   "time": 4,
+   "icon": "plasma-refining",
+   "inputs": [
+    {
+     "item": 1007,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1120,
+     "count": 1
+    },
+    {
+     "item": 1114,
+     "count": 2
+    }
+   ],
+   "factories": [
+    2308
+   ],
+   "mob": 3
+  },
+  {
+   "id": 17,
+   "type": 1,
+   "name": "高能石墨",
+   "time": 2,
+   "icon": "graphite",
+   "inputs": [
+    {
+     "item": 1006,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1109,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2302,
+    2315,
+    2319
+   ],
+   "mob": 3
+  },
+  {
+   "id": 18,
+   "type": 15,
+   "name": "能量矩阵",
+   "time": 6,
+   "icon": "e-matrix",
+   "inputs": [
+    {
+     "item": 1109,
+     "count": 2
+    },
+    {
+     "item": 1120,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 6002,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2901,
+    2902
+   ],
+   "mob": 3
+  },
+  {
+   "id": 19,
+   "type": 4,
+   "name": "液氢燃料棒",
+   "time": 6,
+   "icon": "hydrogen-energy-fuel",
+   "inputs": [
+    {
+     "item": 1106,
+     "count": 1
+    },
+    {
+     "item": 1120,
+     "count": 10
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1801,
+     "count": 2
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 20,
+   "type": 4,
+   "name": "推进器",
+   "time": 4,
+   "icon": "fuel-thruster",
+   "inputs": [
+    {
+     "item": 1103,
+     "count": 2
+    },
+    {
+     "item": 1104,
+     "count": 3
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1405,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 21,
+   "type": 4,
+   "name": "加力推进器",
+   "time": 6,
+   "icon": "ion-thruster",
+   "inputs": [
+    {
+     "item": 1107,
+     "count": 5
+    },
+    {
+     "item": 1204,
+     "count": 5
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1406,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 22,
+   "type": 4,
+   "name": "化工厂",
+   "time": 5,
+   "icon": "chemical-plant",
+   "inputs": [
+    {
+     "item": 1103,
+     "count": 8
+    },
+    {
+     "item": 1108,
+     "count": 8
+    },
+    {
+     "item": 1110,
+     "count": 8
+    },
+    {
+     "item": 1301,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2309,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 23,
+   "type": 2,
+   "name": "塑料",
+   "time": 3,
+   "icon": "plastic",
+   "inputs": [
+    {
+     "item": 1114,
+     "count": 2
+    },
+    {
+     "item": 1109,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1115,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2309,
+    2317
+   ],
+   "mob": 3
+  },
+  {
+   "id": 24,
+   "type": 2,
+   "name": "硫酸",
+   "time": 6,
+   "icon": "sulphuric-acid",
+   "inputs": [
+    {
+     "item": 1114,
+     "count": 6
+    },
+    {
+     "item": 1005,
+     "count": 8
+    },
+    {
+     "item": 1000,
+     "count": 4
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1116,
+     "count": 4
+    }
+   ],
+   "factories": [
+    2309,
+    2317
+   ],
+   "mob": 3
+  },
+  {
+   "id": 25,
+   "type": 2,
+   "name": "有机晶体",
+   "time": 6,
+   "icon": "crystal-rubber",
+   "inputs": [
+    {
+     "item": 1115,
+     "count": 2
+    },
+    {
+     "item": 1114,
+     "count": 1
+    },
+    {
+     "item": 1000,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1117,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2309,
+    2317
+   ],
+   "mob": 3
+  },
+  {
+   "id": 26,
+   "type": 4,
+   "name": "钛晶石",
+   "time": 4,
+   "icon": "titan-crystal",
+   "inputs": [
+    {
+     "item": 1117,
+     "count": 1
+    },
+    {
+     "item": 1106,
+     "count": 3
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1118,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 27,
+   "type": 15,
+   "name": "结构矩阵",
+   "time": 8,
+   "icon": "c-matrix",
+   "inputs": [
+    {
+     "item": 1112,
+     "count": 1
+    },
+    {
+     "item": 1118,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 6003,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2901,
+    2902
+   ],
+   "mob": 3
+  },
+  {
+   "id": 28,
+   "type": 4,
+   "name": "卡西米尔晶体",
+   "time": 4,
+   "icon": "casimir-crystal",
+   "inputs": [
+    {
+     "item": 1118,
+     "count": 1
+    },
+    {
+     "item": 1123,
+     "count": 2
+    },
+    {
+     "item": 1120,
+     "count": 12
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1126,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 29,
+   "type": 4,
+   "name": "卡西米尔晶体（高效）",
+   "time": 4,
+   "icon": "casimir-crystal-lv2",
+   "inputs": [
+    {
+     "item": 1014,
+     "count": 8
+    },
+    {
+     "item": 1123,
+     "count": 2
+    },
+    {
+     "item": 1120,
+     "count": 12
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1126,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 30,
+   "type": 4,
+   "name": "钛化玻璃",
+   "time": 5,
+   "icon": "titan-glass",
+   "inputs": [
+    {
+     "item": 1110,
+     "count": 2
+    },
+    {
+     "item": 1106,
+     "count": 2
+    },
+    {
+     "item": 1000,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1119,
+     "count": 2
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 31,
+   "type": 2,
+   "name": "石墨烯",
+   "time": 3,
+   "icon": "graphene",
+   "inputs": [
+    {
+     "item": 1109,
+     "count": 3
+    },
+    {
+     "item": 1116,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1123,
+     "count": 2
+    }
+   ],
+   "factories": [
+    2309,
+    2317
+   ],
+   "mob": 3
+  },
+  {
+   "id": 32,
+   "type": 2,
+   "name": "石墨烯（高效）",
+   "time": 2,
+   "icon": "graphene-lv2",
+   "inputs": [
+    {
+     "item": 1011,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1123,
+     "count": 2
+    },
+    {
+     "item": 1120,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2309,
+    2317
+   ],
+   "mob": 3
+  },
+  {
+   "id": 33,
+   "type": 2,
+   "name": "碳纳米管",
+   "time": 4,
+   "icon": "nanotube",
+   "inputs": [
+    {
+     "item": 1123,
+     "count": 3
+    },
+    {
+     "item": 1106,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1124,
+     "count": 2
+    }
+   ],
+   "factories": [
+    2309,
+    2317
+   ],
+   "mob": 3
+  },
+  {
+   "id": 35,
+   "type": 2,
+   "name": "碳纳米管（高效）",
+   "time": 4,
+   "icon": "nanotube-lv2",
+   "inputs": [
+    {
+     "item": 1015,
+     "count": 6
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1124,
+     "count": 2
+    }
+   ],
+   "factories": [
+    2309,
+    2317
+   ],
+   "mob": 3
+  },
+  {
+   "id": 36,
+   "type": 4,
+   "name": "粒子宽带",
+   "time": 8,
+   "icon": "particle-wide-band",
+   "inputs": [
+    {
+     "item": 1124,
+     "count": 2
+    },
+    {
+     "item": 1113,
+     "count": 2
+    },
+    {
+     "item": 1115,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1402,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 37,
+   "type": 1,
+   "name": "晶格硅",
+   "time": 2,
+   "icon": "silicium-high-purity",
+   "inputs": [
+    {
+     "item": 1105,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1113,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2302,
+    2315,
+    2319
+   ],
+   "mob": 3
+  },
+  {
+   "id": 38,
+   "type": 4,
+   "name": "位面过滤器",
+   "time": 12,
+   "icon": "plane-filter",
+   "inputs": [
+    {
+     "item": 1126,
+     "count": 1
+    },
+    {
+     "item": 1119,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1304,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 39,
+   "type": 4,
+   "name": "微型粒子对撞机",
+   "time": 15,
+   "icon": "hadron-collider",
+   "inputs": [
+    {
+     "item": 1107,
+     "count": 20
+    },
+    {
+     "item": 1125,
+     "count": 20
+    },
+    {
+     "item": 1205,
+     "count": 25
+    },
+    {
+     "item": 1123,
+     "count": 10
+    },
+    {
+     "item": 1303,
+     "count": 8
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2310,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 40,
+   "type": 5,
+   "name": "重氢",
+   "time": 2.5,
+   "icon": "deuterium",
+   "inputs": [
+    {
+     "item": 1120,
+     "count": 10
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1121,
+     "count": 5
+    }
+   ],
+   "factories": [
+    2310
+   ],
+   "mob": 1
+  },
+  {
+   "id": 41,
+   "type": 4,
+   "name": "氘核燃料棒",
+   "time": 12,
+   "icon": "deuterium-energy-fuel",
+   "inputs": [
+    {
+     "item": 1107,
+     "count": 1
+    },
+    {
+     "item": 1121,
+     "count": 20
+    },
+    {
+     "item": 1205,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1802,
+     "count": 2
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 42,
+   "type": 4,
+   "name": "湮灭约束球",
+   "time": 20,
+   "icon": "fusion-capacitor",
+   "inputs": [
+    {
+     "item": 1206,
+     "count": 1
+    },
+    {
+     "item": 1303,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1403,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 43,
+   "type": 4,
+   "name": "人造恒星",
+   "time": 30,
+   "icon": "fusion-reactor",
+   "inputs": [
+    {
+     "item": 1107,
+     "count": 20
+    },
+    {
+     "item": 1125,
+     "count": 20
+    },
+    {
+     "item": 1403,
+     "count": 10
+    },
+    {
+     "item": 1305,
+     "count": 10
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2210,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 44,
+   "type": 4,
+   "name": "反物质燃料棒",
+   "time": 24,
+   "icon": "antimatter-energy-fuel",
+   "inputs": [
+    {
+     "item": 1122,
+     "count": 12
+    },
+    {
+     "item": 1120,
+     "count": 12
+    },
+    {
+     "item": 1403,
+     "count": 1
+    },
+    {
+     "item": 1107,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1803,
+     "count": 2
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 1
+  },
+  {
+   "id": 45,
+   "type": 4,
+   "name": "制造台 Mk.I",
+   "time": 2,
+   "icon": "assembler-1",
+   "inputs": [
+    {
+     "item": 1101,
+     "count": 4
+    },
+    {
+     "item": 1201,
+     "count": 8
+    },
+    {
+     "item": 1301,
+     "count": 4
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2303,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 46,
+   "type": 4,
+   "name": "制造台 Mk.II",
+   "time": 3,
+   "icon": "assembler-2",
+   "inputs": [
+    {
+     "item": 2303,
+     "count": 1
+    },
+    {
+     "item": 1123,
+     "count": 8
+    },
+    {
+     "item": 1303,
+     "count": 4
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2304,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 1
+  },
+  {
+   "id": 47,
+   "type": 4,
+   "name": "制造台 Mk.III",
+   "time": 4,
+   "icon": "assembler-3",
+   "inputs": [
+    {
+     "item": 2304,
+     "count": 1
+    },
+    {
+     "item": 1402,
+     "count": 8
+    },
+    {
+     "item": 1305,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2305,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 1
+  },
+  {
+   "id": 48,
+   "type": 4,
+   "name": "采矿机",
+   "time": 3,
+   "icon": "mining-drill",
+   "inputs": [
+    {
+     "item": 1101,
+     "count": 4
+    },
+    {
+     "item": 1301,
+     "count": 2
+    },
+    {
+     "item": 1202,
+     "count": 2
+    },
+    {
+     "item": 1201,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2301,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 49,
+   "type": 4,
+   "name": "抽水站",
+   "time": 4,
+   "icon": "water-pump",
+   "inputs": [
+    {
+     "item": 1101,
+     "count": 8
+    },
+    {
+     "item": 1108,
+     "count": 4
+    },
+    {
+     "item": 1203,
+     "count": 4
+    },
+    {
+     "item": 1301,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2306,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 50,
+   "type": 4,
+   "name": "电路板",
+   "time": 1,
+   "icon": "circuit-board",
+   "inputs": [
+    {
+     "item": 1101,
+     "count": 2
+    },
+    {
+     "item": 1104,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1301,
+     "count": 2
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 51,
+   "type": 4,
+   "name": "处理器",
+   "time": 3,
+   "icon": "processor",
+   "inputs": [
+    {
+     "item": 1301,
+     "count": 2
+    },
+    {
+     "item": 1302,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1303,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 52,
+   "type": 4,
+   "name": "量子芯片",
+   "time": 6,
+   "icon": "quantum-processor",
+   "inputs": [
+    {
+     "item": 1303,
+     "count": 2
+    },
+    {
+     "item": 1304,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1305,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 53,
+   "type": 4,
+   "name": "微晶元件",
+   "time": 2,
+   "icon": "micro-component",
+   "inputs": [
+    {
+     "item": 1105,
+     "count": 2
+    },
+    {
+     "item": 1104,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1302,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 54,
+   "type": 4,
+   "name": "有机晶体（原始）",
+   "time": 6,
+   "icon": "crystal-rubber-lv0",
+   "inputs": [
+    {
+     "item": 1030,
+     "count": 20
+    },
+    {
+     "item": 1031,
+     "count": 30
+    },
+    {
+     "item": 1000,
+     "count": 10
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1117,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 55,
+   "type": 15,
+   "name": "信息矩阵",
+   "time": 10,
+   "icon": "i-matrix",
+   "inputs": [
+    {
+     "item": 1303,
+     "count": 2
+    },
+    {
+     "item": 1402,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 6004,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2901,
+    2902
+   ],
+   "mob": 3
+  },
+  {
+   "id": 56,
+   "type": 4,
+   "name": "电弧熔炉",
+   "time": 3,
+   "icon": "smelter",
+   "inputs": [
+    {
+     "item": 1101,
+     "count": 4
+    },
+    {
+     "item": 1108,
+     "count": 2
+    },
+    {
+     "item": 1301,
+     "count": 4
+    },
+    {
+     "item": 1202,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2302,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 57,
+   "type": 1,
+   "name": "玻璃",
+   "time": 2,
+   "icon": "glass",
+   "inputs": [
+    {
+     "item": 1005,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1110,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2302,
+    2315,
+    2319
+   ],
+   "mob": 3
+  },
+  {
+   "id": 58,
+   "type": 3,
+   "name": "X射线裂解",
+   "time": 4,
+   "icon": "X-ray",
+   "inputs": [
+    {
+     "item": 1114,
+     "count": 1
+    },
+    {
+     "item": 1120,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1120,
+     "count": 3
+    },
+    {
+     "item": 1109,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2308
+   ],
+   "mob": 1
+  },
+  {
+   "id": 59,
+   "type": 1,
+   "name": "高纯硅块",
+   "time": 2,
+   "icon": "silicium-single-crystal",
+   "inputs": [
+    {
+     "item": 1003,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1105,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2302,
+    2315,
+    2319
+   ],
+   "mob": 3
+  },
+  {
+   "id": 60,
+   "type": 1,
+   "name": "金刚石",
+   "time": 2,
+   "icon": "diamond",
+   "inputs": [
+    {
+     "item": 1109,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1112,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2302,
+    2315,
+    2319
+   ],
+   "mob": 3
+  },
+  {
+   "id": 61,
+   "type": 1,
+   "name": "金刚石（高效）",
+   "time": 1.5,
+   "icon": "diamond-lv2",
+   "inputs": [
+    {
+     "item": 1012,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1112,
+     "count": 2
+    }
+   ],
+   "factories": [
+    2302,
+    2315,
+    2319
+   ],
+   "mob": 3
+  },
+  {
+   "id": 62,
+   "type": 4,
+   "name": "晶格硅（高效）",
+   "time": 1.5,
+   "icon": "silicium-high-purity-lv2",
+   "inputs": [
+    {
+     "item": 1013,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1113,
+     "count": 2
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 63,
+   "type": 1,
+   "name": "钢材",
+   "time": 3,
+   "icon": "steel-plate",
+   "inputs": [
+    {
+     "item": 1101,
+     "count": 3
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1103,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2302,
+    2315,
+    2319
+   ],
+   "mob": 3
+  },
+  {
+   "id": 64,
+   "type": 4,
+   "name": "火力发电厂",
+   "time": 5,
+   "icon": "fuel-plant",
+   "inputs": [
+    {
+     "item": 1101,
+     "count": 10
+    },
+    {
+     "item": 1108,
+     "count": 4
+    },
+    {
+     "item": 1201,
+     "count": 4
+    },
+    {
+     "item": 1202,
+     "count": 4
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2204,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 65,
+   "type": 1,
+   "name": "钛块",
+   "time": 2,
+   "icon": "titanium-plate",
+   "inputs": [
+    {
+     "item": 1004,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1106,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2302,
+    2315,
+    2319
+   ],
+   "mob": 3
+  },
+  {
+   "id": 66,
+   "type": 1,
+   "name": "钛合金",
+   "time": 12,
+   "icon": "titanium-alloy",
+   "inputs": [
+    {
+     "item": 1106,
+     "count": 4
+    },
+    {
+     "item": 1103,
+     "count": 4
+    },
+    {
+     "item": 1116,
+     "count": 8
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1107,
+     "count": 4
+    }
+   ],
+   "factories": [
+    2302,
+    2315,
+    2319
+   ],
+   "mob": 3
+  },
+  {
+   "id": 67,
+   "type": 4,
+   "name": "太阳能板",
+   "time": 6,
+   "icon": "solar-panel",
+   "inputs": [
+    {
+     "item": 1104,
+     "count": 10
+    },
+    {
+     "item": 1105,
+     "count": 10
+    },
+    {
+     "item": 1301,
+     "count": 5
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2205,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 68,
+   "type": 4,
+   "name": "光子合并器",
+   "time": 3,
+   "icon": "photo-shifter",
+   "inputs": [
+    {
+     "item": 1111,
+     "count": 2
+    },
+    {
+     "item": 1301,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1404,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 69,
+   "type": 4,
+   "name": "光子合并器（高效）",
+   "time": 3,
+   "icon": "photo-shifter-lv2",
+   "inputs": [
+    {
+     "item": 1014,
+     "count": 1
+    },
+    {
+     "item": 1301,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1404,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 70,
+   "type": 4,
+   "name": "太阳帆",
+   "time": 4,
+   "icon": "solar-collector",
+   "inputs": [
+    {
+     "item": 1123,
+     "count": 1
+    },
+    {
+     "item": 1404,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1501,
+     "count": 2
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 71,
+   "type": 4,
+   "name": "电磁轨道弹射器",
+   "time": 6,
+   "icon": "em-rail-ejector",
+   "inputs": [
+    {
+     "item": 1103,
+     "count": 20
+    },
+    {
+     "item": 1201,
+     "count": 20
+    },
+    {
+     "item": 1303,
+     "count": 5
+    },
+    {
+     "item": 1205,
+     "count": 10
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2311,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 72,
+   "type": 4,
+   "name": "射线重构站",
+   "time": 8,
+   "icon": "ray-receiver",
+   "inputs": [
+    {
+     "item": 1103,
+     "count": 20
+    },
+    {
+     "item": 1105,
+     "count": 20
+    },
+    {
+     "item": 1404,
+     "count": 10
+    },
+    {
+     "item": 1303,
+     "count": 5
+    },
+    {
+     "item": 1205,
+     "count": 20
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2208,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 73,
+   "type": 4,
+   "name": "卫星配电站",
+   "time": 5,
+   "icon": "orbital-substation",
+   "inputs": [
+    {
+     "item": 2202,
+     "count": 1
+    },
+    {
+     "item": 1205,
+     "count": 10
+    },
+    {
+     "item": 1125,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2212,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 1
+  },
+  {
+   "id": 74,
+   "type": 5,
+   "name": "质能储存",
+   "time": 2,
+   "icon": "photon-formula",
+   "inputs": [
+    {
+     "item": 1208,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1122,
+     "count": 2
+    },
+    {
+     "item": 1120,
+     "count": 2
+    }
+   ],
+   "factories": [
+    2310
+   ],
+   "mob": 1
+  },
+  {
+   "id": 75,
+   "type": 15,
+   "name": "宇宙矩阵",
+   "time": 15,
+   "icon": "u-matrix",
+   "inputs": [
+    {
+     "item": 6001,
+     "count": 1
+    },
+    {
+     "item": 6002,
+     "count": 1
+    },
+    {
+     "item": 6003,
+     "count": 1
+    },
+    {
+     "item": 6004,
+     "count": 1
+    },
+    {
+     "item": 6005,
+     "count": 1
+    },
+    {
+     "item": 1122,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 6006,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2901,
+    2902
+   ],
+   "mob": 3
+  },
+  {
+   "id": 76,
+   "type": 4,
+   "name": "蓄电器",
+   "time": 3,
+   "icon": "accumulator",
+   "inputs": [
+    {
+     "item": 1101,
+     "count": 6
+    },
+    {
+     "item": 1205,
+     "count": 1
+    },
+    {
+     "item": 1113,
+     "count": 3
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2206,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 77,
+   "type": 4,
+   "name": "能量枢纽",
+   "time": 15,
+   "icon": "energy-exchanger",
+   "inputs": [
+    {
+     "item": 1107,
+     "count": 40
+    },
+    {
+     "item": 1103,
+     "count": 40
+    },
+    {
+     "item": 1303,
+     "count": 40
+    },
+    {
+     "item": 1206,
+     "count": 8
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2209,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 78,
+   "type": 4,
+   "name": "空间翘曲器",
+   "time": 10,
+   "icon": "space-warper",
+   "inputs": [
+    {
+     "item": 1209,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1210,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 79,
+   "type": 4,
+   "name": "空间翘曲器（高级）",
+   "time": 10,
+   "icon": "space-warper-lv2",
+   "inputs": [
+    {
+     "item": 6005,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1210,
+     "count": 8
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 80,
+   "type": 4,
+   "name": "框架材料",
+   "time": 6,
+   "icon": "frame-material",
+   "inputs": [
+    {
+     "item": 1124,
+     "count": 4
+    },
+    {
+     "item": 1107,
+     "count": 1
+    },
+    {
+     "item": 1105,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1125,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 81,
+   "type": 4,
+   "name": "戴森球组件",
+   "time": 8,
+   "icon": "dyson-sphere-component",
+   "inputs": [
+    {
+     "item": 1125,
+     "count": 3
+    },
+    {
+     "item": 1501,
+     "count": 3
+    },
+    {
+     "item": 1303,
+     "count": 3
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1502,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 82,
+   "type": 4,
+   "name": "垂直发射井",
+   "time": 30,
+   "icon": "vertical-launching-silo",
+   "inputs": [
+    {
+     "item": 1107,
+     "count": 80
+    },
+    {
+     "item": 1125,
+     "count": 30
+    },
+    {
+     "item": 1209,
+     "count": 20
+    },
+    {
+     "item": 1305,
+     "count": 10
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2312,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 83,
+   "type": 4,
+   "name": "小型运载火箭",
+   "time": 6,
+   "icon": "rocket",
+   "inputs": [
+    {
+     "item": 1502,
+     "count": 2
+    },
+    {
+     "item": 1802,
+     "count": 4
+    },
+    {
+     "item": 1305,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1503,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 84,
+   "type": 4,
+   "name": "传送带",
+   "time": 1,
+   "icon": "belt-1",
+   "inputs": [
+    {
+     "item": 1101,
+     "count": 2
+    },
+    {
+     "item": 1201,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2001,
+     "count": 3
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 85,
+   "type": 4,
+   "name": "分拣器",
+   "time": 1,
+   "icon": "inserter-1",
+   "inputs": [
+    {
+     "item": 1101,
+     "count": 1
+    },
+    {
+     "item": 1301,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2011,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 86,
+   "type": 4,
+   "name": "小型储物仓",
+   "time": 2,
+   "icon": "storage-1",
+   "inputs": [
+    {
+     "item": 1101,
+     "count": 4
+    },
+    {
+     "item": 1108,
+     "count": 4
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2101,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 87,
+   "type": 4,
+   "name": "四向分流器",
+   "time": 2,
+   "icon": "splitter-4dir",
+   "inputs": [
+    {
+     "item": 1101,
+     "count": 3
+    },
+    {
+     "item": 1201,
+     "count": 2
+    },
+    {
+     "item": 1301,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2020,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 88,
+   "type": 4,
+   "name": "高速分拣器",
+   "time": 1,
+   "icon": "inserter-2",
+   "inputs": [
+    {
+     "item": 2011,
+     "count": 2
+    },
+    {
+     "item": 1203,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2012,
+     "count": 2
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 1
+  },
+  {
+   "id": 89,
+   "type": 4,
+   "name": "高速传送带",
+   "time": 1,
+   "icon": "belt-2",
+   "inputs": [
+    {
+     "item": 2001,
+     "count": 3
+    },
+    {
+     "item": 1204,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2002,
+     "count": 3
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 1
+  },
+  {
+   "id": 90,
+   "type": 4,
+   "name": "极速分拣器",
+   "time": 1,
+   "icon": "inserter-3",
+   "inputs": [
+    {
+     "item": 2012,
+     "count": 2
+    },
+    {
+     "item": 1204,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2013,
+     "count": 2
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 1
+  },
+  {
+   "id": 91,
+   "type": 4,
+   "name": "大型储物仓",
+   "time": 4,
+   "icon": "storage-2",
+   "inputs": [
+    {
+     "item": 1103,
+     "count": 8
+    },
+    {
+     "item": 1108,
+     "count": 8
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2102,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 92,
+   "type": 4,
+   "name": "极速传送带",
+   "time": 1,
+   "icon": "belt-3",
+   "inputs": [
+    {
+     "item": 2002,
+     "count": 3
+    },
+    {
+     "item": 1205,
+     "count": 1
+    },
+    {
+     "item": 1123,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2003,
+     "count": 3
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 1
+  },
+  {
+   "id": 93,
+   "type": 4,
+   "name": "行星内物流运输站",
+   "time": 20,
+   "icon": "logistic-station",
+   "inputs": [
+    {
+     "item": 1103,
+     "count": 40
+    },
+    {
+     "item": 1106,
+     "count": 40
+    },
+    {
+     "item": 1303,
+     "count": 40
+    },
+    {
+     "item": 1206,
+     "count": 20
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2103,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 94,
+   "type": 4,
+   "name": "物流运输机",
+   "time": 4,
+   "icon": "logistic-drone",
+   "inputs": [
+    {
+     "item": 1101,
+     "count": 5
+    },
+    {
+     "item": 1303,
+     "count": 2
+    },
+    {
+     "item": 1405,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 5001,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 95,
+   "type": 4,
+   "name": "星际物流运输站",
+   "time": 30,
+   "icon": "interstellar-logistic-station",
+   "inputs": [
+    {
+     "item": 2103,
+     "count": 1
+    },
+    {
+     "item": 1107,
+     "count": 40
+    },
+    {
+     "item": 1206,
+     "count": 20
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2104,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 1
+  },
+  {
+   "id": 96,
+   "type": 4,
+   "name": "星际物流运输船",
+   "time": 6,
+   "icon": "logistic-vessel",
+   "inputs": [
+    {
+     "item": 1107,
+     "count": 10
+    },
+    {
+     "item": 1303,
+     "count": 10
+    },
+    {
+     "item": 1406,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 5002,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 97,
+   "type": 4,
+   "name": "电动机",
+   "time": 2,
+   "icon": "electric-motor",
+   "inputs": [
+    {
+     "item": 1101,
+     "count": 2
+    },
+    {
+     "item": 1201,
+     "count": 1
+    },
+    {
+     "item": 1202,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1203,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 98,
+   "type": 4,
+   "name": "电磁涡轮",
+   "time": 2,
+   "icon": "mag-turbine",
+   "inputs": [
+    {
+     "item": 1203,
+     "count": 2
+    },
+    {
+     "item": 1202,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1204,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 99,
+   "type": 4,
+   "name": "粒子容器",
+   "time": 4,
+   "icon": "partical-capacitor",
+   "inputs": [
+    {
+     "item": 1204,
+     "count": 2
+    },
+    {
+     "item": 1104,
+     "count": 2
+    },
+    {
+     "item": 1123,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1206,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 100,
+   "type": 4,
+   "name": "粒子容器（高效）",
+   "time": 4,
+   "icon": "partical-capacitor-lv2",
+   "inputs": [
+    {
+     "item": 1016,
+     "count": 10
+    },
+    {
+     "item": 1104,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1206,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 101,
+   "type": 4,
+   "name": "引力透镜",
+   "time": 6,
+   "icon": "gravity-lens",
+   "inputs": [
+    {
+     "item": 1112,
+     "count": 4
+    },
+    {
+     "item": 1127,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1209,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 102,
+   "type": 15,
+   "name": "引力矩阵",
+   "time": 24,
+   "icon": "g-matrix",
+   "inputs": [
+    {
+     "item": 1209,
+     "count": 1
+    },
+    {
+     "item": 1305,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 6005,
+     "count": 2
+    }
+   ],
+   "factories": [
+    2901,
+    2902
+   ],
+   "mob": 3
+  },
+  {
+   "id": 103,
+   "type": 4,
+   "name": "超级磁场环",
+   "time": 3,
+   "icon": "hyper-magnetism-ring",
+   "inputs": [
+    {
+     "item": 1204,
+     "count": 2
+    },
+    {
+     "item": 1102,
+     "count": 3
+    },
+    {
+     "item": 1109,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1205,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 104,
+   "type": 5,
+   "name": "奇异物质",
+   "time": 8,
+   "icon": "strange-matter-generator",
+   "inputs": [
+    {
+     "item": 1206,
+     "count": 2
+    },
+    {
+     "item": 1101,
+     "count": 2
+    },
+    {
+     "item": 1121,
+     "count": 10
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1127,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2310
+   ],
+   "mob": 3
+  },
+  {
+   "id": 106,
+   "type": 4,
+   "name": "增产剂 Mk.I",
+   "time": 0.5,
+   "icon": "accelerator-1",
+   "inputs": [
+    {
+     "item": 1006,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1141,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 107,
+   "type": 4,
+   "name": "增产剂 Mk.II",
+   "time": 1,
+   "icon": "accelerator-2",
+   "inputs": [
+    {
+     "item": 1141,
+     "count": 2
+    },
+    {
+     "item": 1112,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1142,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 108,
+   "type": 4,
+   "name": "增产剂 Mk.III",
+   "time": 2,
+   "icon": "accelerator-3",
+   "inputs": [
+    {
+     "item": 1142,
+     "count": 2
+    },
+    {
+     "item": 1124,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1143,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 109,
+   "type": 4,
+   "name": "喷涂机",
+   "time": 3,
+   "icon": "spray-coater",
+   "inputs": [
+    {
+     "item": 1103,
+     "count": 4
+    },
+    {
+     "item": 1401,
+     "count": 2
+    },
+    {
+     "item": 1301,
+     "count": 2
+    },
+    {
+     "item": 1302,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2313,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 110,
+   "type": 4,
+   "name": "分馏塔",
+   "time": 3,
+   "icon": "fractionator",
+   "inputs": [
+    {
+     "item": 1103,
+     "count": 8
+    },
+    {
+     "item": 1108,
+     "count": 4
+    },
+    {
+     "item": 1110,
+     "count": 4
+    },
+    {
+     "item": 1303,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2314,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 111,
+   "type": 4,
+   "name": "轨道采集器",
+   "time": 30,
+   "icon": "orbital-collector",
+   "inputs": [
+    {
+     "item": 2104,
+     "count": 1
+    },
+    {
+     "item": 1205,
+     "count": 50
+    },
+    {
+     "item": 1406,
+     "count": 20
+    },
+    {
+     "item": 2207,
+     "count": 20
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2105,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 1
+  },
+  {
+   "id": 112,
+   "type": 4,
+   "name": "地基",
+   "time": 1,
+   "icon": "terrain-tool",
+   "inputs": [
+    {
+     "item": 1108,
+     "count": 3
+    },
+    {
+     "item": 1103,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1131,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 113,
+   "type": 4,
+   "name": "微型聚变发电站",
+   "time": 10,
+   "icon": "fusion-power-station",
+   "inputs": [
+    {
+     "item": 1107,
+     "count": 12
+    },
+    {
+     "item": 1205,
+     "count": 10
+    },
+    {
+     "item": 1124,
+     "count": 8
+    },
+    {
+     "item": 1303,
+     "count": 4
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2211,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 114,
+   "type": 4,
+   "name": "储液罐",
+   "time": 2,
+   "icon": "storage-tank",
+   "inputs": [
+    {
+     "item": 1101,
+     "count": 8
+    },
+    {
+     "item": 1108,
+     "count": 4
+    },
+    {
+     "item": 1110,
+     "count": 4
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2106,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 115,
+   "type": 8,
+   "name": "重氢分馏",
+   "time": 100,
+   "icon": "deuterium-formula",
+   "inputs": [
+    {
+     "item": 1120,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1121,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2314
+   ],
+   "mob": 1
+  },
+  {
+   "id": 116,
+   "type": 4,
+   "name": "位面熔炉",
+   "time": 5,
+   "icon": "smelter-2",
+   "inputs": [
+    {
+     "item": 2302,
+     "count": 1
+    },
+    {
+     "item": 1125,
+     "count": 5
+    },
+    {
+     "item": 1304,
+     "count": 4
+    },
+    {
+     "item": 1016,
+     "count": 15
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2315,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 1
+  },
+  {
+   "id": 117,
+   "type": 4,
+   "name": "流速监测器",
+   "time": 2,
+   "icon": "monitor",
+   "inputs": [
+    {
+     "item": 1101,
+     "count": 3
+    },
+    {
+     "item": 1201,
+     "count": 2
+    },
+    {
+     "item": 1110,
+     "count": 1
+    },
+    {
+     "item": 1301,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2030,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 118,
+   "type": 4,
+   "name": "地热发电站",
+   "time": 6,
+   "icon": "geothermal-power-station",
+   "inputs": [
+    {
+     "item": 1103,
+     "count": 15
+    },
+    {
+     "item": 1104,
+     "count": 20
+    },
+    {
+     "item": 1404,
+     "count": 4
+    },
+    {
+     "item": 1205,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2213,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 119,
+   "type": 4,
+   "name": "大型采矿机",
+   "time": 20,
+   "icon": "mining-drill-mk2",
+   "inputs": [
+    {
+     "item": 1107,
+     "count": 20
+    },
+    {
+     "item": 1125,
+     "count": 10
+    },
+    {
+     "item": 1205,
+     "count": 10
+    },
+    {
+     "item": 1305,
+     "count": 4
+    },
+    {
+     "item": 1014,
+     "count": 40
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2316,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 120,
+   "type": 4,
+   "name": "自动集装机",
+   "time": 4,
+   "icon": "piler",
+   "inputs": [
+    {
+     "item": 1103,
+     "count": 3
+    },
+    {
+     "item": 1201,
+     "count": 4
+    },
+    {
+     "item": 1205,
+     "count": 1
+    },
+    {
+     "item": 1303,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2040,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 121,
+   "type": 3,
+   "name": "重整精炼",
+   "time": 4,
+   "icon": "reforming-refine",
+   "inputs": [
+    {
+     "item": 1114,
+     "count": 2
+    },
+    {
+     "item": 1120,
+     "count": 1
+    },
+    {
+     "item": 1006,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1114,
+     "count": 3
+    }
+   ],
+   "factories": [
+    2308
+   ],
+   "mob": 1
+  },
+  {
+   "id": 122,
+   "type": 4,
+   "name": "物流配送器",
+   "time": 8,
+   "icon": "delivery-machine",
+   "inputs": [
+    {
+     "item": 1101,
+     "count": 8
+    },
+    {
+     "item": 1401,
+     "count": 4
+    },
+    {
+     "item": 1303,
+     "count": 4
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2107,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 123,
+   "type": 4,
+   "name": "配送运输机",
+   "time": 2,
+   "icon": "delivery-drone",
+   "inputs": [
+    {
+     "item": 1101,
+     "count": 2
+    },
+    {
+     "item": 1407,
+     "count": 1
+    },
+    {
+     "item": 1303,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 5003,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 124,
+   "type": 4,
+   "name": "量子化工厂",
+   "time": 10,
+   "icon": "chemical-plant-2",
+   "inputs": [
+    {
+     "item": 2309,
+     "count": 1
+    },
+    {
+     "item": 1119,
+     "count": 10
+    },
+    {
+     "item": 1127,
+     "count": 3
+    },
+    {
+     "item": 1305,
+     "count": 3
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2317,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 1
+  },
+  {
+   "id": 125,
+   "type": 4,
+   "name": "高斯机枪塔",
+   "time": 4,
+   "icon": "turret-gauss",
+   "inputs": [
+    {
+     "item": 1101,
+     "count": 8
+    },
+    {
+     "item": 1201,
+     "count": 8
+    },
+    {
+     "item": 1301,
+     "count": 2
+    },
+    {
+     "item": 1202,
+     "count": 4
+    }
+   ],
+   "outputs": [
+    {
+     "item": 3001,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 126,
+   "type": 4,
+   "name": "高频激光塔",
+   "time": 6,
+   "icon": "turret-laser",
+   "inputs": [
+    {
+     "item": 1103,
+     "count": 9
+    },
+    {
+     "item": 1401,
+     "count": 6
+    },
+    {
+     "item": 1301,
+     "count": 6
+    },
+    {
+     "item": 1404,
+     "count": 9
+    }
+   ],
+   "outputs": [
+    {
+     "item": 3002,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 127,
+   "type": 4,
+   "name": "聚爆加农炮",
+   "time": 5,
+   "icon": "turret-cannon",
+   "inputs": [
+    {
+     "item": 1103,
+     "count": 10
+    },
+    {
+     "item": 1203,
+     "count": 8
+    },
+    {
+     "item": 1301,
+     "count": 10
+    },
+    {
+     "item": 1205,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 3003,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 128,
+   "type": 4,
+   "name": "磁化电浆炮",
+   "time": 10,
+   "icon": "turret-plasma",
+   "inputs": [
+    {
+     "item": 1107,
+     "count": 20
+    },
+    {
+     "item": 1119,
+     "count": 10
+    },
+    {
+     "item": 1205,
+     "count": 10
+    },
+    {
+     "item": 1401,
+     "count": 5
+    },
+    {
+     "item": 1303,
+     "count": 5
+    }
+   ],
+   "outputs": [
+    {
+     "item": 3004,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 129,
+   "type": 4,
+   "name": "导弹防御塔",
+   "time": 6,
+   "icon": "turret-missile",
+   "inputs": [
+    {
+     "item": 1103,
+     "count": 8
+    },
+    {
+     "item": 1203,
+     "count": 6
+    },
+    {
+     "item": 1301,
+     "count": 12
+    },
+    {
+     "item": 1407,
+     "count": 6
+    }
+   ],
+   "outputs": [
+    {
+     "item": 3005,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 130,
+   "type": 4,
+   "name": "干扰塔",
+   "time": 5,
+   "icon": "turret-disturb",
+   "inputs": [
+    {
+     "item": 1104,
+     "count": 12
+    },
+    {
+     "item": 1401,
+     "count": 9
+    },
+    {
+     "item": 1112,
+     "count": 6
+    },
+    {
+     "item": 1303,
+     "count": 3
+    }
+   ],
+   "outputs": [
+    {
+     "item": 3006,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 131,
+   "type": 4,
+   "name": "信号塔",
+   "time": 6,
+   "icon": "turret-signal",
+   "inputs": [
+    {
+     "item": 2202,
+     "count": 2
+    },
+    {
+     "item": 1103,
+     "count": 12
+    },
+    {
+     "item": 1113,
+     "count": 6
+    }
+   ],
+   "outputs": [
+    {
+     "item": 3007,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 1
+  },
+  {
+   "id": 132,
+   "type": 4,
+   "name": "行星护盾发生器",
+   "time": 10,
+   "icon": "turret-shield",
+   "inputs": [
+    {
+     "item": 1103,
+     "count": 20
+    },
+    {
+     "item": 1204,
+     "count": 20
+    },
+    {
+     "item": 1205,
+     "count": 5
+    },
+    {
+     "item": 1206,
+     "count": 5
+    }
+   ],
+   "outputs": [
+    {
+     "item": 3008,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 133,
+   "type": 4,
+   "name": "燃烧单元",
+   "time": 3,
+   "icon": "explosive",
+   "inputs": [
+    {
+     "item": 1006,
+     "count": 3
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1128,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 134,
+   "type": 2,
+   "name": "爆破单元",
+   "time": 6,
+   "icon": "high-explosive",
+   "inputs": [
+    {
+     "item": 1128,
+     "count": 2
+    },
+    {
+     "item": 1115,
+     "count": 2
+    },
+    {
+     "item": 1116,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1129,
+     "count": 2
+    }
+   ],
+   "factories": [
+    2309,
+    2317
+   ],
+   "mob": 3
+  },
+  {
+   "id": 135,
+   "type": 2,
+   "name": "晶石爆破单元",
+   "time": 24,
+   "icon": "particle-explosive",
+   "inputs": [
+    {
+     "item": 1129,
+     "count": 8
+    },
+    {
+     "item": 1126,
+     "count": 1
+    },
+    {
+     "item": 1113,
+     "count": 8
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1130,
+     "count": 8
+    }
+   ],
+   "factories": [
+    2309,
+    2317
+   ],
+   "mob": 3
+  },
+  {
+   "id": 136,
+   "type": 4,
+   "name": "机枪弹箱",
+   "time": 1,
+   "icon": "bullet",
+   "inputs": [
+    {
+     "item": 1104,
+     "count": 3
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1601,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 137,
+   "type": 4,
+   "name": "钛化弹箱",
+   "time": 2,
+   "icon": "bullet-titanium",
+   "inputs": [
+    {
+     "item": 1601,
+     "count": 1
+    },
+    {
+     "item": 1106,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1602,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 138,
+   "type": 4,
+   "name": "超合金弹箱",
+   "time": 3,
+   "icon": "bullet-alloy",
+   "inputs": [
+    {
+     "item": 1602,
+     "count": 1
+    },
+    {
+     "item": 1107,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1603,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 139,
+   "type": 4,
+   "name": "炮弹组",
+   "time": 1.5,
+   "icon": "cannonball",
+   "inputs": [
+    {
+     "item": 1104,
+     "count": 9
+    },
+    {
+     "item": 1128,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1604,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 140,
+   "type": 4,
+   "name": "高爆炮弹组",
+   "time": 3,
+   "icon": "cannonball-cluster",
+   "inputs": [
+    {
+     "item": 1604,
+     "count": 1
+    },
+    {
+     "item": 1106,
+     "count": 6
+    },
+    {
+     "item": 1129,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1605,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 141,
+   "type": 4,
+   "name": "晶石炮弹组",
+   "time": 6,
+   "icon": "cannonball-alloy",
+   "inputs": [
+    {
+     "item": 1605,
+     "count": 1
+    },
+    {
+     "item": 1107,
+     "count": 3
+    },
+    {
+     "item": 1130,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1606,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 142,
+   "type": 4,
+   "name": "等离子胶囊",
+   "time": 2,
+   "icon": "capsule-energy",
+   "inputs": [
+    {
+     "item": 1123,
+     "count": 1
+    },
+    {
+     "item": 1102,
+     "count": 2
+    },
+    {
+     "item": 1121,
+     "count": 10
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1607,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 143,
+   "type": 4,
+   "name": "反物质胶囊",
+   "time": 2,
+   "icon": "capsule-antimatter",
+   "inputs": [
+    {
+     "item": 1607,
+     "count": 1
+    },
+    {
+     "item": 1206,
+     "count": 1
+    },
+    {
+     "item": 1120,
+     "count": 10
+    },
+    {
+     "item": 1122,
+     "count": 10
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1608,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 144,
+   "type": 4,
+   "name": "导弹组",
+   "time": 2,
+   "icon": "missile",
+   "inputs": [
+    {
+     "item": 1104,
+     "count": 6
+    },
+    {
+     "item": 1301,
+     "count": 3
+    },
+    {
+     "item": 1128,
+     "count": 2
+    },
+    {
+     "item": 1407,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1609,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 145,
+   "type": 4,
+   "name": "超音速导弹组",
+   "time": 4,
+   "icon": "missile-supersonic",
+   "inputs": [
+    {
+     "item": 1609,
+     "count": 2
+    },
+    {
+     "item": 1303,
+     "count": 4
+    },
+    {
+     "item": 1129,
+     "count": 4
+    },
+    {
+     "item": 1405,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1610,
+     "count": 2
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 146,
+   "type": 4,
+   "name": "引力导弹组",
+   "time": 6,
+   "icon": "missile-graviton",
+   "inputs": [
+    {
+     "item": 1610,
+     "count": 3
+    },
+    {
+     "item": 1130,
+     "count": 6
+    },
+    {
+     "item": 1127,
+     "count": 3
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1611,
+     "count": 3
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 147,
+   "type": 4,
+   "name": "原型机",
+   "time": 2,
+   "icon": "fighter-shield",
+   "inputs": [
+    {
+     "item": 1101,
+     "count": 3
+    },
+    {
+     "item": 1407,
+     "count": 1
+    },
+    {
+     "item": 1301,
+     "count": 2
+    },
+    {
+     "item": 1401,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 5101,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 148,
+   "type": 4,
+   "name": "精准无人机",
+   "time": 4,
+   "icon": "fighter-plasma",
+   "inputs": [
+    {
+     "item": 5101,
+     "count": 1
+    },
+    {
+     "item": 1204,
+     "count": 1
+    },
+    {
+     "item": 1301,
+     "count": 2
+    },
+    {
+     "item": 1404,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 5102,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 149,
+   "type": 4,
+   "name": "攻击无人机",
+   "time": 4,
+   "icon": "fighter-laser",
+   "inputs": [
+    {
+     "item": 5101,
+     "count": 1
+    },
+    {
+     "item": 1204,
+     "count": 1
+    },
+    {
+     "item": 1303,
+     "count": 1
+    },
+    {
+     "item": 1206,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 5103,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 150,
+   "type": 4,
+   "name": "护卫舰",
+   "time": 5,
+   "icon": "warship-plasma",
+   "inputs": [
+    {
+     "item": 1107,
+     "count": 5
+    },
+    {
+     "item": 1406,
+     "count": 1
+    },
+    {
+     "item": 1303,
+     "count": 2
+    },
+    {
+     "item": 1206,
+     "count": 3
+    }
+   ],
+   "outputs": [
+    {
+     "item": 5111,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 151,
+   "type": 4,
+   "name": "驱逐舰",
+   "time": 8,
+   "icon": "warship-laser",
+   "inputs": [
+    {
+     "item": 1125,
+     "count": 20
+    },
+    {
+     "item": 1406,
+     "count": 4
+    },
+    {
+     "item": 1303,
+     "count": 4
+    },
+    {
+     "item": 1127,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 5112,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 105,
+   "type": 4,
+   "name": "动力引擎",
+   "time": 3,
+   "icon": "engine",
+   "inputs": [
+    {
+     "item": 1202,
+     "count": 1
+    },
+    {
+     "item": 1104,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1407,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 152,
+   "type": 4,
+   "name": "战场分析基站",
+   "time": 6,
+   "icon": "battle-base",
+   "inputs": [
+    {
+     "item": 1103,
+     "count": 12
+    },
+    {
+     "item": 1301,
+     "count": 18
+    },
+    {
+     "item": 1302,
+     "count": 6
+    },
+    {
+     "item": 1407,
+     "count": 12
+    }
+   ],
+   "outputs": [
+    {
+     "item": 3009,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 153,
+   "type": 4,
+   "name": "自演化研究站",
+   "time": 4,
+   "icon": "lab-2",
+   "inputs": [
+    {
+     "item": 2901,
+     "count": 1
+    },
+    {
+     "item": 5202,
+     "count": 10
+    },
+    {
+     "item": 5201,
+     "count": 20
+    },
+    {
+     "item": 1305,
+     "count": 4
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2902,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 1
+  },
+  {
+   "id": 154,
+   "type": 4,
+   "name": "重组式制造台",
+   "time": 5,
+   "icon": "assembler-4",
+   "inputs": [
+    {
+     "item": 2305,
+     "count": 1
+    },
+    {
+     "item": 5203,
+     "count": 10
+    },
+    {
+     "item": 5206,
+     "count": 30
+    },
+    {
+     "item": 1305,
+     "count": 4
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2318,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 1
+  },
+  {
+   "id": 155,
+   "type": 4,
+   "name": "负熵熔炉",
+   "time": 6,
+   "icon": "smelter-3",
+   "inputs": [
+    {
+     "item": 2315,
+     "count": 1
+    },
+    {
+     "item": 5204,
+     "count": 10
+    },
+    {
+     "item": 5206,
+     "count": 30
+    },
+    {
+     "item": 1305,
+     "count": 4
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2319,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 1
+  },
+  {
+   "id": 156,
+   "type": 4,
+   "name": "奇异湮灭燃料棒",
+   "time": 32,
+   "icon": "virtual-energy-fuel",
+   "inputs": [
+    {
+     "item": 1803,
+     "count": 8
+    },
+    {
+     "item": 5205,
+     "count": 1
+    },
+    {
+     "item": 1127,
+     "count": 2
+    },
+    {
+     "item": 1125,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1804,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 1
+  },
+  {
+   "id": 157,
+   "type": 4,
+   "name": "近程电浆塔",
+   "time": 8,
+   "icon": "turret-plasma-ground",
+   "inputs": [
+    {
+     "item": 1103,
+     "count": 15
+    },
+    {
+     "item": 1205,
+     "count": 5
+    },
+    {
+     "item": 1401,
+     "count": 5
+    },
+    {
+     "item": 1303,
+     "count": 5
+    }
+   ],
+   "outputs": [
+    {
+     "item": 3010,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 158,
+   "type": 4,
+   "name": "干扰胶囊",
+   "time": 2,
+   "icon": "em-disturb",
+   "inputs": [
+    {
+     "item": 1204,
+     "count": 1
+    },
+    {
+     "item": 1401,
+     "count": 1
+    },
+    {
+     "item": 1120,
+     "count": 3
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1612,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 159,
+   "type": 4,
+   "name": "压制胶囊",
+   "time": 8,
+   "icon": "em-suppress",
+   "inputs": [
+    {
+     "item": 1612,
+     "count": 2
+    },
+    {
+     "item": 1205,
+     "count": 1
+    },
+    {
+     "item": 1119,
+     "count": 2
+    }
+   ],
+   "outputs": [
+    {
+     "item": 1613,
+     "count": 2
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 3
+  },
+  {
+   "id": 160,
+   "type": 4,
+   "name": "集装分拣器",
+   "time": 1,
+   "icon": "inserter-4",
+   "inputs": [
+    {
+     "item": 2013,
+     "count": 2
+    },
+    {
+     "item": 1205,
+     "count": 1
+    },
+    {
+     "item": 1303,
+     "count": 1
+    }
+   ],
+   "outputs": [
+    {
+     "item": 2014,
+     "count": 1
+    }
+   ],
+   "factories": [
+    2303,
+    2304,
+    2305,
+    2318
+   ],
+   "mob": 1
+  }
+ ]
+}
