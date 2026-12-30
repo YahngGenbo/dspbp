@@ -2,8 +2,8 @@
 
 戴森球计划量化计算器 + 可交互的车间布局规划 Demo
 
-- 在线体验：https://yahnggenbo.github.io/dypbp/
-- 源码仓库：https://github.com/YahngGenbo/dypbp
+- 在线体验：https://yahnggenbo.github.io/dspbp/
+- 源码仓库：https://github.com/YahngGenbo/dspbp
 - 技术栈：React 19、TypeScript、Vite 8、javascript-lp-solver
 
 参考 [dsp-calc.pro](https://dsp-calc.pro/) 的量化思路重做：输入目标产物与产能，自动计算全链物料、设施与电力，并把产线铺成一张可拖动、点选、追踪料流的车间沙盘。界面只保留功能标签与数据，详细口径与操作说明统一放在本文档。
