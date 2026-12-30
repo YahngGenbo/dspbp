@@ -57,7 +57,6 @@ export function ProcessPipeline({
     <section className="panel pipeline-panel" aria-label="生产流程">
       <header className="panel-head pipeline-head">
         <div>
-          <div className="panel-eyebrow"><Layers3 size={13} /> PROCESS PIPELINE</div>
           <div className="panel-title-row">
             <h2>生产流程</h2>
             <span className="count-badge">{plan.steps.length} 道工序</span>

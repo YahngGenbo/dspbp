@@ -26,9 +26,7 @@ export function SidebarPanels({ plan, onOpenLayout }: Props) {
       <section className="layout-cta" role="region" aria-label="布局规划入口">
         <div className="cta-grid" aria-hidden="true" />
         <div className="cta-copy">
-          <div className="panel-eyebrow amber"><LayoutDashboard size={13} /> LAYOUT PLANNER · DEMO</div>
           <h3>布局规划</h3>
-          <p>按当前方案生成可交互沙盘</p>
           <button type="button" className="btn-primary cta-btn" onClick={onOpenLayout} data-testid="open-layout">
             打开布局规划 <ArrowRight size={16} />
           </button>
@@ -49,7 +47,6 @@ export function SidebarPanels({ plan, onOpenLayout }: Props) {
       <section className="panel side-panel raw-panel">
         <header className="panel-head compact">
           <div>
-            <div className="panel-eyebrow"><Pickaxe size={13} /> RAW INPUTS</div>
             <div className="panel-title-row">
               <h2>原料需求</h2>
               <span className="count-badge">{plan.raw.length} 种</span>
@@ -110,7 +107,6 @@ export function SidebarPanels({ plan, onOpenLayout }: Props) {
         <section className="panel side-panel byproduct-panel">
           <header className="panel-head compact">
             <div>
-              <div className="panel-eyebrow amber"><Recycle size={13} /> BY-PRODUCTS</div>
               <div className="panel-title-row">
                 <h2>副产物余量</h2>
                 <span className="count-badge amber">{plan.byproducts.length} 种</span>
@@ -132,14 +128,12 @@ export function SidebarPanels({ plan, onOpenLayout }: Props) {
               </div>
             ))}
           </div>
-          <p className="byproduct-note">不计入目标产能与原料抵扣。</p>
         </section>
       )}
 
       <section className="panel side-panel facility-panel">
         <header className="panel-head compact">
           <div>
-            <div className="panel-eyebrow"><Factory size={13} /> FACILITY MANIFEST</div>
             <div className="panel-title-row">
               <h2>设施清单</h2>
               <span className="count-badge">{plan.machineSummary.length} 类</span>

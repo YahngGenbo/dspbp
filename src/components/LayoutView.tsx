@@ -384,7 +384,6 @@ export function LayoutView({ plan, onOpenCalculator }: Props) {
         <aside className="layout-side panel">
           <header className="layout-side-head">
             <div>
-              <div className="panel-eyebrow"><Layers3 size={13} /> MODULES</div>
               <h3>工段导航</h3>
             </div>
             <button type="button" className="icon-btn small" onClick={resetPositions} title="还原自动排布" aria-label="还原自动排布">
@@ -707,7 +706,6 @@ export function LayoutView({ plan, onOpenCalculator }: Props) {
         {/* --------------------------- inspector -------------------------- */}
         <aside className="inspector panel">
           <header className="inspector-head">
-            <div className="panel-eyebrow"><Crosshair size={13} /> INSPECTOR</div>
             <div className="inspector-title-row">
               <h3>
                 {selectedModule ? (selection?.type === 'machine' ? '设备检视' : '工段检视') : selectedLink ? '料流检视' : selectedRaw ? '原料入口' : '车间总览'}
@@ -785,17 +783,6 @@ function OverviewInspector({
         <div><span>预估功耗</span><strong>{fmtKw(plan.totalPowerKw)}</strong></div>
       </div>
 
-      {plan.config.proliferator > 0 && (
-        <div className="inspector-tip amber">
-          <FlaskConical size={14} />
-          <p>喷涂产线排在最前；喷涂流默认隐藏，可在工具栏打开。</p>
-        </div>
-      )}
-
-      <div className="inspector-tip">
-        <Info size={14} />
-        <p>规划示意，非逐格蓝图。方块数 = 实装台数。</p>
-      </div>
     </div>
   );
 }
@@ -804,8 +791,6 @@ function ModuleInspector({ module: m, machineIndex, plan }: { module: LayoutModu
   const step = m.step;
   const primary = itemsById[step.primaryItemId];
   const primaryOut = step.outputs.find((o) => o.itemId === step.primaryItemId) ?? step.outputs[0];
-  const info = plan.config.proliferator > 0 ? PROLIFERATORS[plan.config.proliferator as 1 | 2 | 3] : null;
-  const tier = plan.config.proliferator;
   const footprint = footprintForMachine(step.machineId);
   return (
     <div className="inspector-module" style={{ ['--ins-accent' as string]: m.accent.main } as CSSProperties}>
@@ -843,7 +828,7 @@ function ModuleInspector({ module: m, machineIndex, plan }: { module: LayoutModu
         <ItemIcon itemId={step.machineId} size={36} />
         <div>
           <strong>{step.machine.name}</strong>
-          <small>单机 {(60 / step.effectiveTime).toFixed(2)} 次/min · 额定 {fmtKw((step.machine.powerKw ?? 0) * (step.effect.powerMul || 1))}{step.effect.powerMul > 1 ? '（含喷涂）' : ''}</small>
+          <small>{(60 / step.effectiveTime).toFixed(2)} 次/min · {fmtKw((step.machine.powerKw ?? 0) * (step.effect.powerMul || 1))}</small>
         </div>
         <span className="facility-footprint">{Math.round(footprint.w / GRID)}×{Math.round(footprint.h / GRID)} 格</span>
       </div>
@@ -861,24 +846,6 @@ function ModuleInspector({ module: m, machineIndex, plan }: { module: LayoutModu
         <div><span>投入合计</span><strong>{fmt(flowTotal(step.inputs), 2)}<small>/m</small></strong></div>
         <div><span>产出合计</span><strong>{fmt(flowTotal(step.outputs), 2)}<small>/m</small></strong></div>
       </div>
-
-      {step.effect.active && info && (
-        <div className={`inspector-tip ${step.effect.powerMul > 1 ? 'amber' : ''}`}>
-          <Zap size={14} />
-          <p>
-            {plan.config.proliferatorMode === 'extra'
-              ? `${info.shortName} 增产生效：全部产出 ×${info.extra}，设施功耗 ×${info.power}。`
-              : `${info.shortName} 加速生效：单机提速 ×${info.speed}，设施功耗 ×${info.power}。`}
-            {step.sprayedInputs > 0 && ` 本工段喷涂 ${fmt(step.sprayedInputs, 2)} 件/min。`}
-          </p>
-        </div>
-      )}
-      {tier > 0 && !step.effect.active && (
-        <div className="inspector-tip amber">
-          <Info size={14} />
-          <p>{step.effect.reason === 'extra-not-allowed' ? '该配方不支持额外产出喷涂，因此保持原生速度与基础功耗。' : '该配方不支持当前喷涂模式，保持基础状态。'}</p>
-        </div>
-      )}
 
       <div className="inspector-section-title">物料进出</div>
       <div className="io-block">
@@ -939,12 +906,6 @@ function LinkInspector({ link, plan, fromLabel, toLabel }: { link: LayoutLink; p
           <strong>{toLabel}</strong>
         </div>
       </div>
-      {link.spray && (
-        <div className="inspector-tip amber">
-          <Info size={14} />
-          <p>增产剂不进入配方，仅在上料前喷涂。</p>
-        </div>
-      )}
       {balance && (
         <>
           <div className="inspector-section-title">物料全链账本</div>
@@ -1001,10 +962,6 @@ function RawInspector({
             </div>
           );
         })}
-      </div>
-      <div className="inspector-tip">
-        <Info size={14} />
-        <p>全链合计；副产物余量不冲减开采量。</p>
       </div>
       <div className="inspector-stats compact">
         <div><span>目标产物</span><strong style={{ fontSize: 13 }}>{plan.target.name}</strong></div>

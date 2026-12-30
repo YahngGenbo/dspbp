@@ -745,7 +745,7 @@ kbd {
 }
 .cta-grid { position: absolute; inset: 0; background-image: linear-gradient(rgba(125, 211, 252, 0.07) 1px, transparent 1px), linear-gradient(90deg, rgba(125, 211, 252, 0.07) 1px, transparent 1px); background-size: 26px 26px; mask-image: linear-gradient(90deg, rgba(0, 0, 0, 0.85), transparent); -webkit-mask-image: linear-gradient(90deg, rgba(0, 0, 0, 0.85), transparent); pointer-events: none; }
 .cta-copy { position: relative; z-index: 2; max-width: 72%; }
-.cta-copy h3 { margin: 0 0 6px; color: #f3fbff; font-size: 29px; font-weight: 650; line-height: 1.25; letter-spacing: 0.005em; text-shadow: 0 2px 20px rgba(0, 0, 0, 0.4); }
+.cta-copy h3 { margin: 0 0 15px; color: #f3fbff; font-size: 30px; font-weight: 650; line-height: 1.25; letter-spacing: 0.005em; text-shadow: 0 2px 20px rgba(0, 0, 0, 0.4); }
 .cta-copy p { margin: 0 0 15px; max-width: 260px; color: #a2bfd0; font-size: 12px; line-height: 1.65; }
 .cta-btn { padding: 11px 17px; font-size: 13px; border-radius: 12px; }
 .cta-meta { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; color: #86a9b5; font-size: 10px; position: relative; z-index: 2; }

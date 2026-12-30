@@ -61,7 +61,6 @@ export function InfoModal({ open, onClose }: Props) {
         <header className="info-modal-head">
           <div className="info-modal-badge"><FlaskConical size={22} /></div>
           <div>
-            <div className="panel-eyebrow">METHODOLOGY</div>
             <h2 id="info-modal-title">计算口径与边界</h2>
           </div>
           <button type="button" className="icon-btn" onClick={onClose} aria-label="关闭计算口径" data-testid="close-info">

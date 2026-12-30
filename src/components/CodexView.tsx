@@ -48,10 +48,6 @@ export function CodexView({ onUseTarget }: Props) {
     <div className="page codex-page">
       <section className="codex-hero">
         <div>
-          <div className="eyebrow">
-            <span className="eyebrow-pip" />
-            RECIPE CODEX
-          </div>
           <h1>
             配方<span className="text-glow">图鉴</span>
           </h1>
