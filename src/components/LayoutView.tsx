@@ -27,7 +27,6 @@ import {
   Recycle,
   RotateCcw,
   Route,
-  SlidersHorizontal,
   Sparkles,
   Tag,
   Zap,
@@ -99,7 +98,7 @@ export function LayoutView({ plan, onOpenCalculator }: Props) {
   const layouts = useMemo(() => ({ horizontal: buildLayout(plan, 'horizontal'), vertical: buildLayout(plan, 'vertical') }), [plan]);
   const autoOrientation = useMemo(() => {
     // Heuristic for the desktop canvas aspect (~812 × 759): pick whichever flow direction fills more of the stage.
-    const fitScore = (w: number, h: number) => Math.min(770 / Math.max(1, w), 717 / Math.max(1, h));
+    const fitScore = (w: number, h: number) => Math.min(832 / Math.max(1, w), 862 / Math.max(1, h));
     const hScore = fitScore(layouts.horizontal.width, layouts.horizontal.height);
     const vScore = fitScore(layouts.vertical.width, layouts.vertical.height);
     return vScore > hScore * 1.04 ? 'vertical' : 'horizontal';
@@ -137,7 +136,7 @@ export function LayoutView({ plan, onOpenCalculator }: Props) {
     const h = el.clientHeight;
     if (!w || !h) return;
     const pad = 21;
-    const k = clamp(Math.min((w - pad * 2) / baseLayout.width, (h - pad * 2) / baseLayout.height), MIN_ZOOM, 1.02);
+    const k = clamp(Math.min((w - pad * 2) / baseLayout.width, (h - pad * 2) / baseLayout.height), MIN_ZOOM, 1.08);
     const next = { k, tx: (w - baseLayout.width * k) / 2, ty: (h - baseLayout.height * k) / 2 };
     viewRef.current = next;
     setView(next);
@@ -380,21 +379,6 @@ export function LayoutView({ plan, onOpenCalculator }: Props) {
 
   return (
     <div className="page layout-page">
-      <div className="layout-topline">
-        <div className="layout-heading">
-          <div className="eyebrow">
-            <span className="eyebrow-pip amber" />
-            LAYOUT STUDIO <span className="eyebrow-slash">/</span> 布局规划 <span className="demo-chip">DEMO</span>
-          </div>
-          <div className="layout-title-row">
-            <h1>车间布局沙盘</h1>
-          </div>
-        </div>
-        <button type="button" className="btn-ghost layout-back" onClick={onOpenCalculator}>
-          <SlidersHorizontal size={14} /> 调整生产方案
-        </button>
-      </div>
-
       <div className="layout-workspace">
         {/* --------------------------- left rail --------------------------- */}
         <aside className="layout-side panel">

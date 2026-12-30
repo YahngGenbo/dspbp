@@ -23,6 +23,29 @@ export function SidebarPanels({ plan, onOpenLayout }: Props) {
 
   return (
     <aside className="sidebar" aria-label="原料与设施摘要">
+      <section className="layout-cta" role="region" aria-label="布局规划入口">
+        <div className="cta-grid" aria-hidden="true" />
+        <div className="cta-copy">
+          <div className="panel-eyebrow amber"><LayoutDashboard size={13} /> LAYOUT PLANNER · DEMO</div>
+          <h3>布局规划</h3>
+          <p>按当前方案生成可交互沙盘</p>
+          <button type="button" className="btn-primary cta-btn" onClick={onOpenLayout} data-testid="open-layout">
+            打开布局规划 <ArrowRight size={16} />
+          </button>
+          {plan.steps.length > 0 && (
+            <div className="cta-meta">
+              <span>{plan.steps.length} 个工段</span>
+              <span>{plan.totalMachinesBuilt} 台设施</span>
+            </div>
+          )}
+        </div>
+        <div className="cta-orbit" aria-hidden="true">
+          <span className="orbit-ring r1" />
+          <span className="orbit-ring r2" />
+          <span className="orbit-core" />
+        </div>
+      </section>
+
       <section className="panel side-panel raw-panel">
         <header className="panel-head compact">
           <div>
@@ -149,22 +172,6 @@ export function SidebarPanels({ plan, onOpenLayout }: Props) {
         )}
       </section>
 
-      <section className="layout-cta" role="region" aria-label="布局规划入口">
-        <div className="cta-grid" aria-hidden="true" />
-        <div className="cta-copy">
-          <div className="panel-eyebrow amber"><LayoutDashboard size={13} /> LAYOUT PLANNER · DEMO</div>
-          <h3>布局规划</h3>
-          <p>按当前方案生成可交互沙盘</p>
-          <button type="button" className="btn-primary cta-btn" onClick={onOpenLayout} data-testid="open-layout">
-            打开布局规划 <ArrowRight size={16} />
-          </button>
-        </div>
-        <div className="cta-orbit" aria-hidden="true">
-          <span className="orbit-ring r1" />
-          <span className="orbit-ring r2" />
-          <span className="orbit-core" />
-        </div>
-      </section>
     </aside>
   );
 }
